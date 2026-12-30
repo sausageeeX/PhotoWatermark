@@ -1,0 +1,1 @@
+"""PhotoWatermark desktop application package."""
