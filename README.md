@@ -10,7 +10,7 @@
 ![PySide6](https://img.shields.io/badge/UI-PySide6-394957?style=flat-square)
 ![Pillow](https://img.shields.io/badge/imaging-Pillow-394957?style=flat-square)
 
-**[下载 Windows x64 单文件版](dist/PhotoWatermark-Windows-x64.exe)**　·　[版本说明与 SHA256](../RELEASE.md)　·　[快速上手](#快速上手)
+**[下载 Windows x64 单文件版](https://github.com/sausageeeX/PhotoWatermark/releases/latest/download/PhotoWatermark-Windows-x64.exe)**　·　[版本说明与 SHA256](https://github.com/sausageeeX/PhotoWatermark/releases/latest)　·　[快速上手](#快速上手)
 
 ![真实窗口截图，右侧调整文字署名，左侧实时预览湖面右下角的效果](docs/images/studio.png)
 
